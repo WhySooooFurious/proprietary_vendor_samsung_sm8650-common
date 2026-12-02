@@ -25,4 +25,8 @@ was consolidated here.
 Every ROM built from this tree uses the userdebug flavour, and the ROM
 zip itself is signed with release signing keys.
 
+All latest ROM zips are pasted to the build box's Desktop only
+(`~/Desktop` on the build box); no copies are kept anywhere else (the
+former requirement of a dedicated roms/ folder is removed).
+
 Maintainer: hause_wsf

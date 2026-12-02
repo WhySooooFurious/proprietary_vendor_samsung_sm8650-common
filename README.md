@@ -25,6 +25,11 @@ was consolidated here.
 Every ROM built from this tree uses the userdebug flavour, and the ROM
 zip itself is signed with release signing keys.
 
+This is intentional: the build flavour stays userdebug so things such
+as `adb root` still work on the flashed ROM, while the ROM zip's
+signature is release-grade (signed with the release platform keys, not
+the debug/test keys).
+
 All latest ROM zips are pasted to the build box's Desktop only
 (`~/Desktop` on the build box); no copies are kept anywhere else (the
 former requirement of a dedicated roms/ folder is removed).
